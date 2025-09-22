@@ -1,2 +1,23 @@
 # Python
-__pycache__/\n*.pyc\n*.pyo\n*.pyd\n\n# Environments\n.env\n.venv/\nvenv/\n\n# OS\n.DS_Store\n\n# Local files\n*.log\n*.tmp\n\n# Outputs\nencrypted_datakey.bin\nencrypted_datakey.b64\n
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Local files
+*.log
+*.tmp
+
+# Outputs
+encrypted_datakey.bin
+encrypted_datakey.b64
+
+
